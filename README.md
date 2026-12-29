@@ -1,6 +1,7 @@
 # IGAutoFlow — Multi-Account Instagram Outreach Automation
 
-# 🌐 [VISIT THE PROJECT PORTFOLIO WEBSITE](http://localhost)
+# 🌐 [VISIT THE PROJECT PORTFOLIO WEBSITE](https://umargdm.netlify.app/igautoflow)
+# 🌐 [VISIT APP WEBSITE](https://igautoflow.netlify.app)
 
 **Explore the complete project presentation, architecture diagrams, technical design, development process, and live application demonstration.**
 
